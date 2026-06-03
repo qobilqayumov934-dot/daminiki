@@ -1,0 +1,63 @@
+.box{
+  width: 800px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background: wheat;
+  padding: 10px;
+}
+.ser{
+  width: 80%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: wheat;
+  padding: 20px;
+}
+.ser1{
+  width: 800px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: wheat;
+
+}
+.ser1 img{
+  width: 200px;
+  border-radius: 10px;
+  border: 2px solid;
+  height: 100px;
+}
+.bag{
+  width: 800px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: wheat;
+}
+.bag img{
+  width: 390px;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+.ser img{
+  width: 80%;
+  
+}
+.pass{
+  margin-right: 380px;
+}
+.card1{
+  width: 240px;
+  height: 200px;
+  border-radius: 10px;
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
